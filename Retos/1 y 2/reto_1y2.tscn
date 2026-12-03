@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://6ypx0wbs5o4l"]
+
+[ext_resource type="Script" uid="uid://dkeyblt58jc56" path="res://Retos/1 y 2/reto_1y2.gd" id="1_a7i71"]
+
+[node name="Reto1y2" type="Control" unique_id=700772410]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a7i71")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=493862465]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=874525219]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Enunciado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=946533158]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 20
+text = "Los elfos tienen una lista de IDs de objetos, pero no saben cuál es cual. Sólo saben que los 3 objetos más repetidos son los que buscan.
+Dicho esto, me comparten una lista larguísima de IDs y tengo que encontrar los 3 más repetidos y devolverles el resultado de multiplicarlos.
+"
+fit_content = true
+scroll_active = false
+
+[node name="Resultado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=134935243]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 20
+text = "Resultado:
+
+-. Se han guardado todos los items en un archivo de texto.
+-. En el programa se ha creado una función que hace lo siguiente:
+	1. Abre el archivo de texto.
+	2. Guarda todos los números en una Array en formato String.
+	3. Se recorre la Array y se guarda en un diccionario. Los valores nuevos tienen valor 1 y los repetidos aumentan el valor en 1.
+	4. Se cierra el archivo de texto.
+	5. Se extraen los valores del diccionario en una Array.
+	6. Se coge el valor máximo de esta nueva Array.
+	7. Se guarda en una Array la clave del diccionario que tenga dicho valor máximo y a su vez se borra la entrada del diccionario.
+	8. El paso anterior se repite 3 veces.
+	9. Los 3 valores que están en la Array son los 3 valores más repetidos del diccionario. Los multiplicamos.
+	9. El resultado es 558775350 y se ha tardado 845 microsegundos."
+fit_content = true
+scroll_active = false
