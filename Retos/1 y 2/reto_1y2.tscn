@@ -41,9 +41,6 @@ scroll_active = false
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 20
 text = "Resultado:
-
--. Se han guardado todos los items en un archivo de texto.
--. En el programa se ha creado una función que hace lo siguiente:
 	1. Abre el archivo de texto.
 	2. Guarda todos los números en una Array en formato String.
 	3. Se recorre la Array y se guarda en un diccionario. Los valores nuevos tienen valor 1 y los repetidos aumentan el valor en 1.
@@ -53,6 +50,9 @@ text = "Resultado:
 	7. Se guarda en una Array la clave del diccionario que tenga dicho valor máximo y a su vez se borra la entrada del diccionario.
 	8. El paso anterior se repite 3 veces.
 	9. Los 3 valores que están en la Array son los 3 valores más repetidos del diccionario. Los multiplicamos.
-	9. El resultado es 558775350 y se ha tardado 845 microsegundos."
+	10. El resultado es 558775350 y se ha tardado 845 microsegundos.
+
+Resultado 2:
+	Se hace todo igual que antes, pero el paso 7 escoge los 3 valores más bajos en lugar de los más altos."
 fit_content = true
 scroll_active = false

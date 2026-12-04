@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b252uy110xgdh"]
+
+[ext_resource type="Script" uid="uid://br0uy4oa3udbm" path="res://Retos/3 y 4/reto_3y4.gd" id="1_244qf"]
+
+[node name="Reto3y4" type="Control" unique_id=2121113631]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_244qf")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1309113891]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=870205342]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Enunciado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=354577489]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 20
+text = "Hay un robot que tiene que regar una serie de puntos por colores y solo puede recorrer los colores en cierto orden concreto. El orden es el siguiente: roygbv (red, orange, yellow, green, blue, violet... ad infinitum). 
+Debido a esto, si sus órdenes son visitar rry (red,red,yellow), el robot tiene que hacer r > oygbvr > oy, por lo que se habría desplazado 8 unidades.
+Los elfos me dan las instrucciones de movimiento del robot y tengo que descifrar cuánto se ha desplazado."
+fit_content = true
+scroll_active = false
+
+[node name="Resultado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=985484996]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 20
+text = "Resultado:
+	1. Se leen las instrucciones, caracter a caracter.
+	2. Con un enumerador, se calcula la distancia desde un color a otro. Si el objetivo es menor al actual, se suma 6.
+	3. Se suman todas las letras excluyendo el salto de línea que se suma automáticamente y da como resultado 3692.
+
+Resultado 2:
+	1. Se crea un diccionario con las posiciones de los colores preasignadas y con valor 0.
+	2. Se recorre la cadena de caracteres para contabilizar cuántos hay de cada uno.
+	3. Por cada color se multiplica 6 por la cantidad de veces que aparece.
+	4. Para cambiar de color, sumamos 1 vez la distancia máxima entre el actual y el siguiente y luego repetimos el paso 3.
+	5. Hacemos esto tantas veces como colores hay y el resultado da 6079."
+fit_content = true
+scroll_active = false
