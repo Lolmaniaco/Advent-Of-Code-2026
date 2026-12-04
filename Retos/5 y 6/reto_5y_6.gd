@@ -9,7 +9,7 @@ func _ready() -> void:
 	while not file.eof_reached():
 		trees_array.append(file.get_line())
 
-	count_squares(trees_array)
+	count_diagonal_squares(trees_array)
 
 
 func count_squares(forest: Array) -> void:
@@ -31,7 +31,7 @@ func count_squares(forest: Array) -> void:
 				if forest[i + distance][tree] == "#" and forest[i + distance][j] == "#":
 					squares += 1
 
-	print("SQUARES: ", squares)
+	print("Squares: ", squares)
 
 
 func count_diagonal_squares(forest) -> void:
@@ -43,4 +43,20 @@ func count_diagonal_squares(forest) -> void:
 				tree_positions.append(Vector2(i, j))
 
 	for tree in tree_positions:
-		pass
+		for another_tree in tree_positions:
+			if tree == another_tree:
+				continue
+
+			if another_tree.x < tree.x or another_tree.y <= tree.y:
+				continue
+
+			var x_phase: int = another_tree.x - tree.x
+			var y_phase: int = another_tree.y - tree.y
+
+			var point_3 = Vector2(tree.x + y_phase, tree.y - x_phase)
+			var point_4 = Vector2(another_tree.x + y_phase, another_tree.y - x_phase)
+
+			if point_3 in tree_positions and point_4 in tree_positions:
+				squares += 1
+
+	print("Shifted squares: ", squares)

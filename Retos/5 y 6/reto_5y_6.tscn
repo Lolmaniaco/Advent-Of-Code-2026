@@ -30,12 +30,29 @@ theme_override_constants/separation = 40
 
 [node name="Enunciado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=2126746847]
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/normal_font_size = 17
+text = "Tenemos un bosque representado con # para árboles y · para espacios vacíos.
+Necesitamos definir qué árboles fueron plantados artificialmente y cuáles son oriundos, y para saber esto, podemos saber que los árboles que forman un cuadrado fueron plantados artificialmente. Por ello, hemos de identificar qué árboles forman cuadrados entre ellos."
 fit_content = true
 scroll_active = false
 
 [node name="Resultado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1427487556]
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/normal_font_size = 17
+text = "Resultado:
+	1. Se recorre cada línea y se guardan en una array la posición de todos los #.
+	2. Se hace una copia de dicha array.
+	3. Se recorren todos los árboles de la línea quitando los árboles ya estudiados.
+	4. Con cada combinatoria de 2 árboles se buscan si exiten 2 árboles más abajo, siendo el árbol 1 siempre el vértice más arriba/izquierda.
+	5. Con este cálculo, salen 285 cuadrados.
+
+Resultado 2:
+El problema anterior quizás era más eficiente que guardar las posición de todos los árboles, ya que este segundo método más intuitivo requiere también recorrer la matriz entera y luego hacer un ejercicio de recorrer dos veces las matrices creadas. Por su lado, el método propuesto para el problema 1 solo recorre 1 vez la matriz y calcula a medida que la recorre.
+Sin embargo, para este segundo problema, dicho método parece poco útil.
+	1. Se guardan la posición (x,y) de todos los árboles)
+	2. Luego se recorren dos veces las array de árboles para buscar pares que potencialmente formen un cuadraro.
+	3. Si el árbol 1 y 2 tienen las mismas coordenadas ó el árbol 2 tienen una x inferior o una y inferior o igual al árbol 1, se descarta.
+	4. Para cada par de árboles, se calcula su desfase y se busca en los árboles existentes si existe un punto 3 y 4 aplicando los desfases pertinentes.
+	5. Con este cálculo salen 912 cuadrados."
 fit_content = true
 scroll_active = false
