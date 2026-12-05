@@ -28,18 +28,18 @@ theme_override_constants/margin_bottom = 25
 layout_mode = 2
 theme_override_constants/separation = 40
 
-[node name="Enunciado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=946533158]
+[node name="Enunciado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=946533158]
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/normal_font_size = 16
 text = "Los elfos tienen una lista de IDs de objetos, pero no saben cuál es cual. Sólo saben que los 3 objetos más repetidos son los que buscan.
 Dicho esto, me comparten una lista larguísima de IDs y tengo que encontrar los 3 más repetidos y devolverles el resultado de multiplicarlos.
 "
 fit_content = true
 scroll_active = false
 
-[node name="Resultado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=134935243]
+[node name="Resultado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=134935243]
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/normal_font_size = 16
 text = "Resultado:
 	1. Abre el archivo de texto.
 	2. Guarda todos los números en una Array en formato String.
@@ -50,9 +50,21 @@ text = "Resultado:
 	7. Se guarda en una Array la clave del diccionario que tenga dicho valor máximo y a su vez se borra la entrada del diccionario.
 	8. El paso anterior se repite 3 veces.
 	9. Los 3 valores que están en la Array son los 3 valores más repetidos del diccionario. Los multiplicamos.
-	10. El resultado es 558775350 y se ha tardado 845 microsegundos.
+	10. El resultado es 558775350 y se ha tardado 845 microsegundos."
+fit_content = true
+scroll_active = false
 
-Resultado 2:
+[node name="Enunciado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=441733043]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Para la segunda parte, se requiere lo contrario: El ID de los tres objetos menos repetidos y el resultado de multiplicarlos entre sí."
+fit_content = true
+scroll_active = false
+
+[node name="Resultado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1275629385]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Resultado 2:
 	Se hace todo igual que antes, pero el paso 7 escoge los 3 valores más bajos en lugar de los más altos."
 fit_content = true
 scroll_active = false

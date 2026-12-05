@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cpucblp1m1ng8"]
+
+[ext_resource type="Script" uid="uid://ux25olosgsax" path="res://Retos/7 y 8/reto_7y_8.gd" id="1_nfuxa"]
+
+[node name="Reto7y8" type="Control" unique_id=550171926]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nfuxa")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1774428547]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1728004565]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Enunciado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=254095400]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Tenemos una máquina de códigos de barras y tenemos que redibujar todas las que tenemos. Los códigos de barras pueden tener los colores roygbv, como en el problema anterior, y dado que algunos están borrados vienen tal que o??v???y o ??b?????
+Como la máquina repite el código que le demos hasta llenar todas las posiciones, tenemos que encontrar el número mínimo de letras que rellenaría el código completo. Por ejemplo, para los dos problemas anteriores serían: ovyvo > ovyvoovy (costo 5)   y   b > bbbbbbbb (costo 1)"
+fit_content = true
+scroll_active = false
+
+[node name="Resultado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=998491396]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Resultado:
+	1. Establecemos el valor de mod a 1 y entramos en un bucle infinito 
+	2. Buscamos en un bucle desde 0 hasta mod para revisar todas las posiciones entre saltos.
+	3. Dentro de otro bucle, empezamos desde j hasta el final del código y hacemos saltos de tamaño mod.
+	4. Dentro de dicho bucle tenemos que revisar que ninguna posición tenga dos letras diferentes.
+	5. En caso de que alguna dé error, aumentamos mod en 1 y volvemos a empezar a buscar.
+	6. Cuando hayamos chequeado todas las posiciones con un salto mod específico y no haya dado error, es cuando hemos encontradao el mod mínimo."
+fit_content = true
+scroll_active = false
+
+[node name="Enunciado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=304112022]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Ha habido un error al interpretar los datos y no había miles de códigos pequeños, sino que todo era un gran código de barras. Hay que juntar todos los códigos previos en uno solo y calcular el mod igualmente."
+fit_content = true
+scroll_active = false
+
+[node name="Resultado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=285525410]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Resultado:
+	1. Se puede usar la función creada previamente. Solo es necesario concatenar el código de barras para que sea 1 solo y que los datos sean utilizables por la función ya creada previamente."
+fit_content = true
+scroll_active = false

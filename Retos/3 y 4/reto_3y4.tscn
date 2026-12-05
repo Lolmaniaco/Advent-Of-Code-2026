@@ -28,24 +28,36 @@ theme_override_constants/margin_bottom = 25
 layout_mode = 2
 theme_override_constants/separation = 40
 
-[node name="Enunciado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=354577489]
+[node name="Enunciado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=354577489]
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/normal_font_size = 16
 text = "Hay un robot que tiene que regar una serie de puntos por colores y solo puede recorrer los colores en cierto orden concreto. El orden es el siguiente: roygbv (red, orange, yellow, green, blue, violet... ad infinitum). 
 Debido a esto, si sus órdenes son visitar rry (red,red,yellow), el robot tiene que hacer r > oygbvr > oy, por lo que se habría desplazado 8 unidades.
 Los elfos me dan las instrucciones de movimiento del robot y tengo que descifrar cuánto se ha desplazado."
 fit_content = true
 scroll_active = false
 
-[node name="Resultado" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=985484996]
+[node name="Resultado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=985484996]
 layout_mode = 2
-theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/normal_font_size = 16
 text = "Resultado:
 	1. Se leen las instrucciones, caracter a caracter.
 	2. Con un enumerador, se calcula la distancia desde un color a otro. Si el objetivo es menor al actual, se suma 6.
-	3. Se suman todas las letras excluyendo el salto de línea que se suma automáticamente y da como resultado 3692.
+	3. Se suman todas las letras excluyendo el salto de línea que se suma automáticamente y da como resultado 3692."
+fit_content = true
+scroll_active = false
 
-Resultado 2:
+[node name="Enunciado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=118047850]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Ahora, en cambio, queremos que el robot recorra la mayor distancia posible usando las mismas letras que teníamos previamente, por lo que el movimiento más recomendable siempre será el mismo color previo para sumar costo 6. Calcula el costo del camino más largo posible reordenando como se necesite los colores."
+fit_content = true
+scroll_active = false
+
+[node name="Resultado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=802920962]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+text = "Resultado 2:
 	1. Se crea un diccionario con las posiciones de los colores preasignadas y con valor 0.
 	2. Se recorre la cadena de caracteres para contabilizar cuántos hay de cada uno.
 	3. Por cada color se multiplica 6 por la cantidad de veces que aparece.
