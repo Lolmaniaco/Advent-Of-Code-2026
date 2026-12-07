@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://ceoe76ahtodv0"]
+
+[ext_resource type="Script" uid="uid://drse7ffoafm3u" path="res://Retos/9 y 10/reto_9y_10.gd" id="1_dw7fd"]
+
+[node name="Reto9y10" type="Control" unique_id=1991231032]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dw7fd")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1249474525]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2093011350]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Enunciado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=805982052]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+fit_content = true
+scroll_active = false
+
+[node name="Resultado1" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1285398928]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+fit_content = true
+scroll_active = false
+
+[node name="Enunciado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=829506809]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+fit_content = true
+scroll_active = false
+
+[node name="Resultado2" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1463316257]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+fit_content = true
+scroll_active = false
