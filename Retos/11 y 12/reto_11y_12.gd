@@ -23,24 +23,48 @@ func _extract_information() -> void:
 
 
 func _find_center_node() -> void:
-	var lateral_center_found: bool = false
 	var current_node = aux_corner
 	var already_visited: Array = [aux_corner]
 	var steps: int = 0
+	var middle_point: int = (position_counters[2] + position_counters[1]) / 8
 
-	while not lateral_center_found:
+	while steps < middle_point:
 		for i in connections[current_node]:
 			if i not in already_visited and connections[i].size() == 3:
 				already_visited.append(i)
 				current_node = i
 				steps += 1
+				break
 
-			var x = position_counters[2] / 8
-			if steps == x:
-				lateral_center_found = true
+	connections.sort()
+	var right_node: String
+	for i in connections[current_node]:
+		if i not in already_visited and connections[i].size() == 3:
+			right_node = i
 
-	steps = 0
-	already_visited.clear()
+	var left_node: String = already_visited[-2]
+	steps = 1
+	for i in connections[current_node]:
+		if i != left_node and i != right_node and i not in already_visited:
+			already_visited.append(i)
+			current_node = i
+			break
+
+	while steps != middle_point:
+		for i in connections[current_node]:
+			if i in already_visited:
+				continue
+
+			if left_node in connections[i]:
+				left_node = i
+			elif right_node in connections[i]:
+				right_node = i
+			else:
+				current_node = i
+
+		already_visited.append(current_node)
+		steps += 1
+	print("")
 
 
 func _read_connections() -> void:
